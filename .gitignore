@@ -1,0 +1,10 @@
+# Dependencies & build artifacts are ignored at the backend level too,
+# but keep the repo root clean as well.
+/backend/vendor
+/backend/node_modules
+/backend/.env
+/backend/storage/*.key
+/backend/public/storage
+/backend/database/*.sqlite
+.DS_Store
+Thumbs.db
